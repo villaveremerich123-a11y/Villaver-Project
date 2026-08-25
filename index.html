@@ -1,246 +1,506 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
 
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Brew Haven Coffee</title>
-    <link rel="icon" type="image/png" href="images/ChatGPT Image Jul 23, 2026, 09_34_38 AM.png">
 
-    <!-- CSS -->
+    <title>Brew Haven Coffee</title>
+
+    <link rel="icon" type="image/png"
+        href="images/ChatGPT Image Jul 23, 2026, 09_34_38 AM.png">
+
+    <!-- Bootstrap 5.3.8 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+        rel="stylesheet">
+
+    <!-- Custom CSS -->
     <link rel="stylesheet" href="css/style.css">
 
     <!-- Google Font -->
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
 
     <!-- Font Awesome -->
     <link rel="stylesheet"
-    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
 </head>
 
 <body>
 
+<!-- ================= NAVBAR ================= -->
 
 <header>
 
-    <nav class="navbar">
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark px-4">
 
-        <div class="logo">
-            ☕ Emerich's Coffee shop Company
+        <div class="container-fluid">
+
+            <a class="navbar-brand fw-bold" href="#home">
+                ☕ Emerich's Coffee Shop
+            </a>
+
+            <!-- Mobile Menu Button -->
+            <button class="navbar-toggler"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#navbarNav">
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+            <!-- Navigation Links -->
+            <div class="collapse navbar-collapse justify-content-end"
+                 id="navbarNav">
+
+                <ul class="navbar-nav">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#home">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">About</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#menu">Menu</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#gallery">Gallery</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#reviews">Reviews</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+
+                </ul>
+
+            </div>
+
         </div>
-
-        <ul class="nav-links">
-
-            <li><a href="#home">Home</a></li>
-
-            <li><a href="#about">About</a></li>
-
-            <li><a href="#menu">Menu</a></li>
-
-            <li><a href="#gallery">Gallery</a></li>
-
-            <li><a href="#reviews">Reviews</a></li>
-
-            <li><a href="#contact">Contact</a></li>
-
-        </ul>
 
     </nav>
 
 </header>
 
+
 <!-- ================= HERO ================= -->
 
-<section class="hero" id="home">
+<section class="hero d-flex align-items-center text-center"
+         id="home">
 
-    <div class="hero-text">
+    <div class="container">
 
-        <h1>Freshly Brewed Happiness</h1>
+        <div class="hero-text">
 
-        <p>
-            Experience premium coffee crafted from the finest beans around the world.
-        </p>
+            <h1 class="display-3 fw-bold">
+                Freshly Brewed Happiness
+            </h1>
 
-        <a href="#menu" class="btn">Explore Menu</a>
+            <p class="lead">
+                Experience premium coffee crafted from the finest beans
+                around the world.
+            </p>
+
+            <a href="#menu"
+               class="btn btn-warning btn-lg px-4">
+                Explore Menu
+            </a>
+
+        </div>
 
     </div>
 
 </section>
 
+
 <!-- ================= ABOUT ================= -->
 
-<section class="about" id="about">
+<section class="about py-5" id="about">
 
-    <h2>About Brew Haven</h2>
+    <div class="container text-center">
 
-    <p>
+        <h2 class="fw-bold mb-4">
+            About Brew Haven
+        </h2>
 
-        Every cup tells a story. At Brew Haven, we combine ethically sourced beans, warm hospitality, and a calm, timeless atmosphere. Whether you’re fueling your ambition, taking a quiet pause, or making memories with friends—welcome to your home away from home.
+        <p class="lead">
 
-        
+            Every cup tells a story. At Brew Haven, we combine ethically
+            sourced beans, warm hospitality, and a calm, timeless atmosphere.
+            Whether you're fueling your ambition, taking a quiet pause,
+            or making memories with friends—welcome to your home away
+            from home.
 
-    </p>
+        </p>
+
+    </div>
 
 </section>
+
 
 <!-- ================= MENU ================= -->
 
-<section class="menu" id="menu">
+<section class="menu py-5" id="menu">
 
-<h2>Our Menu</h2>
+    <div class="container">
 
-<div class="menu-container">
+        <h2 class="text-center fw-bold mb-5">
+            Our Menu
+        </h2>
 
-<div class="card">
+        <div class="row g-4">
 
-<i class="fa-solid fa-mug-hot"></i>
+            <!-- Espresso -->
+            <div class="col-md-6 col-lg-3">
 
-<h3>Espresso</h3>
+                <div class="card h-100 text-center shadow">
 
-<p>Strong and rich espresso shot.</p>
+                    <div class="card-body">
 
-<h4>₱120</h4>
+                        <i class="fa-solid fa-mug-hot fa-3x mb-3"></i>
 
-</div>
+                        <h3 class="card-title">
+                            Espresso
+                        </h3>
 
-<div class="card">
+                        <p class="card-text">
+                            Strong and rich espresso shot.
+                        </p>
 
-<i class="fa-solid fa-mug-hot"></i>
+                        <h4 class="fw-bold">
+                            ₱120
+                        </h4>
 
-<h3>Cappuccino</h3>
+                    </div>
 
-<p>Fresh milk with premium espresso.</p>
+                </div>
 
-<h4>₱150</h4>
+            </div>
 
-</div>
 
-<div class="card">
+            <!-- Cappuccino -->
+            <div class="col-md-6 col-lg-3">
 
-<i class="fa-solid fa-mug-hot"></i>
+                <div class="card h-100 text-center shadow">
 
-<h3>Caramel Latte</h3>
+                    <div class="card-body">
 
-<p>Sweet caramel with creamy milk.</p>
+                        <i class="fa-solid fa-mug-hot fa-3x mb-3"></i>
 
-<h4>₱170</h4>
+                        <h3 class="card-title">
+                            Cappuccino
+                        </h3>
 
-</div>
+                        <p class="card-text">
+                            Fresh milk with premium espresso.
+                        </p>
 
-<div class="card">
+                        <h4 class="fw-bold">
+                            ₱150
+                        </h4>
 
-<i class="fa-solid fa-cake-candles"></i>
+                    </div>
 
-<h3>Chocolate Cake</h3>
+                </div>
 
-<p>Soft chocolate cake.</p>
+            </div>
 
-<h4>₱140</h4>
 
-</div>
+            <!-- Caramel Latte -->
+            <div class="col-md-6 col-lg-3">
 
-</div>
+                <div class="card h-100 text-center shadow">
+
+                    <div class="card-body">
+
+                        <i class="fa-solid fa-mug-hot fa-3x mb-3"></i>
+
+                        <h3 class="card-title">
+                            Caramel Latte
+                        </h3>
+
+                        <p class="card-text">
+                            Sweet caramel with creamy milk.
+                        </p>
+
+                        <h4 class="fw-bold">
+                            ₱170
+                        </h4>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Chocolate Cake -->
+            <div class="col-md-6 col-lg-3">
+
+                <div class="card h-100 text-center shadow">
+
+                    <div class="card-body">
+
+                        <i class="fa-solid fa-cake-candles fa-3x mb-3"></i>
+
+                        <h3 class="card-title">
+                            Chocolate Cake
+                        </h3>
+
+                        <p class="card-text">
+                            Soft chocolate cake.
+                        </p>
+
+                        <h4 class="fw-bold">
+                            ₱140
+                        </h4>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
 
 </section>
+
 
 <!-- ================= GALLERY ================= -->
 
-<section class="gallery" id="gallery">
+<section class="gallery py-5" id="gallery">
 
-<h2>Gallery</h2>
+    <div class="container">
 
-<div class="gallery-container">
+        <h2 class="text-center fw-bold mb-5">
+            Gallery
+        </h2>
 
-<img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=500" alt="Coffee 1">
-<img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?w=500" alt="Coffee 2">
-<img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=500" alt="Coffee 3">
-<img src="https://images.unsplash.com/photo-1511920170033-f8396924c348?w=500" alt="Coffee 4">
+        <div class="row g-4">
 
-</div>
+            <div class="col-md-6 col-lg-3">
+                <img
+                    src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=500"
+                    class="img-fluid rounded shadow"
+                    alt="Coffee 1">
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+                <img
+                    src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?w=500"
+                    class="img-fluid rounded shadow"
+                    alt="Coffee 2">
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+                <img
+                    src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=500"
+                    class="img-fluid rounded shadow"
+                    alt="Coffee 3">
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+                <img
+                    src="https://images.unsplash.com/photo-1511920170033-f8396924c348?w=500"
+                    class="img-fluid rounded shadow"
+                    alt="Coffee 4">
+            </div>
+
+        </div>
+
+    </div>
 
 </section>
+
 
 <!-- ================= REVIEWS ================= -->
 
-<section class="reviews" id="reviews">
+<section class="reviews py-5" id="reviews">
 
-<h2>Customer Reviews</h2>
+    <div class="container">
 
-<div class="review-box">
+        <h2 class="text-center fw-bold mb-5">
+            Customer Reviews
+        </h2>
 
-<p>
+        <div class="row g-4">
 
-★★★★★
+            <div class="col-md-6">
 
-"The coffee is very amaazing dawg lami kaau ka!"
+                <div class="card shadow h-100">
 
-</p>
+                    <div class="card-body text-center">
 
-<h4>- Boss Elyson</h4>
+                        <p class="fs-5">
+                            ★★★★★
+                        </p>
 
-</div>
+                        <p>
+                            "The coffee is very amazing dawg,
+                            lami kaayo ka!"
+                        </p>
 
-<div class="review-box">
+                        <h5>
+                            - Boss Elyson
+                        </h5>
 
-<p>
+                    </div>
 
-★★★★★
+                </div>
 
-"My favorite coffee shop in town!"
+            </div>
 
-</p>
 
-<h4>- Ate abigael</h4>
+            <div class="col-md-6">
 
-</div>
+                <div class="card shadow h-100">
+
+                    <div class="card-body text-center">
+
+                        <p class="fs-5">
+                            ★★★★★
+                        </p>
+
+                        <p>
+                            "My favorite coffee shop in town!"
+                        </p>
+
+                        <h5>
+                            - Ate Abigael
+                        </h5>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
 
 </section>
+
 
 <!-- ================= CONTACT ================= -->
 
-<section class="contact" id="contact">
+<section class="contact py-5" id="contact">
 
-<h2>Contact Us</h2>
+    <div class="container">
 
-<form>
+        <h2 class="text-center fw-bold mb-5">
+            Contact Us
+        </h2>
 
-<input type="text" placeholder="Your Name">
+        <div class="row justify-content-center">
 
-<input type="email" placeholder="Email Address">
+            <div class="col-md-8 col-lg-6">
 
-<textarea placeholder="Write your message..."></textarea>
+                <form>
 
-<button>Send Message</button>
+                    <div class="mb-3">
 
-</form>
+                        <label class="form-label">
+                            Your Name
+                        </label>
+
+                        <input type="text"
+                               class="form-control"
+                               placeholder="Enter your name">
+
+                    </div>
+
+
+                    <div class="mb-3">
+
+                        <label class="form-label">
+                            Email Address
+                        </label>
+
+                        <input type="email"
+                               class="form-control"
+                               placeholder="Enter your email">
+
+                    </div>
+
+
+                    <div class="mb-3">
+
+                        <label class="form-label">
+                            Message
+                        </label>
+
+                        <textarea
+                            class="form-control"
+                            rows="5"
+                            placeholder="Write your message..."></textarea>
+
+                    </div>
+
+
+                    <button type="submit"
+                            class="btn btn-dark w-100">
+
+                        Send Message
+
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </div>
 
 </section>
 
+
 <!-- ================= FOOTER ================= -->
 
-<footer>
+<footer class="bg-dark text-white text-center py-4">
 
-<p>
+    <div class="container">
 
-© 2026 Brew Haven Coffee | All Rights Reserved.
+        <p class="mb-3">
+            © 2026 Brew Haven Coffee | All Rights Reserved.
+        </p>
 
-</p>
+        <div class="socials">
 
-<div class="socials">
+            <i class="fab fa-facebook mx-2"></i>
 
-<i class="fab fa-facebook"></i>
+            <i class="fab fa-instagram mx-2"></i>
 
-<i class="fab fa-instagram"></i>
+            <i class="fab fa-x-twitter mx-2"></i>
 
-<i class="fab fa-x-twitter"></i>
+            <i class="fab fa-youtube mx-2"></i>
 
-<i class="fab fa-youtube"></i>
+        </div>
 
-</div>
+    </div>
 
 </footer>
 
+
+<!-- ================= BOOTSTRAP JAVASCRIPT ================= -->
+
+<script
+    src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js">
+</script>
+
+<!-- Your JavaScript -->
 <script src="script.js"></script>
 
 </body>
